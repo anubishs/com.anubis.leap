@@ -1,0 +1,14 @@
+{
+  "name": "com.anubis.leap",
+  "version": "1.0.0",
+  "displayName": "Anubis Ultraleap",
+  "unity": "6000.2",
+  "description": "Leap Tools",
+  "author": {
+    "name": "Anubis Alves"
+  },
+  "dependencies": {
+    "com.unity.ugui" : "2.0.0",
+    "com.ultraleap.tracking" : "7.3.0"
+  }
+}
